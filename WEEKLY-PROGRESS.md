@@ -3,4 +3,7 @@
 
 ## Week 1( September 10 - 16 2017)
 
-+ installed git in ubuntu.
++ Installed Git in ubuntu.
++ Created a clone of the latest stable Linux Kernel 4.13.1 from https://www.kernel.org/.
++ Did a initial commit of the cloned repository and pushed the changes to Git Hub.
++ Configured git hub and added Collaborators.
