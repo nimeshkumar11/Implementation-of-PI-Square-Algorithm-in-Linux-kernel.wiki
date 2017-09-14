@@ -4,3 +4,4 @@
 #**## WEEKLY PROGRESS**
 
 Week 1( September 10 - 16 2017)
+. installed git in ubuntu.
