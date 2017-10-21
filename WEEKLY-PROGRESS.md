@@ -17,4 +17,8 @@
 + Consulted with course Instructor and TA.
 
 ## Week 4 (October 8 - 14, 2017)
-+ Started studying Literature which is related to building Linux kernel and creating kernel module.
++ Started studying How to building Linux kernel and creating kernel module.
+
+## Week 5 (October 15 - 21, 2017)
++ Pushed sch_pie2.c file .
++ Removed Scaling of alpha beta from sch_pie2 code.
