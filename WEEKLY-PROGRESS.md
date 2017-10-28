@@ -22,3 +22,6 @@
 ## Week 5 (October 15 - 21, 2017)
 + Pushed sch_pie2.c file .
 + Removed Scaling of alpha beta from sch_pie2 code.
+
+## Week 6 (October 22 - 28, 2017)
++ Added PiSquare logic in src file.
