@@ -27,14 +27,14 @@
 + Added PiSquare logic in src file.
 
 ## Week 7 (October 29 - November 4, 2017)
-+ Successfully completed testing of MADPIE AQM using Flent.
-+ Sent the generated MADPIE Test results to the instructor for review.
++ Successfully completed testing of PIESQUARE AQM using Flent.
++ Sent the generated PIESQUARE Test results to the instructor for review.
 + Improved the indentation of the code as suggested by the instructor.
-+ Generated the patch for MADPIE AQM in Linux kernel.
++ Generated the patch for PIESQUARE AQM in Linux kernel.
 
 ## Summary
 
-  Successfully completed the implementation of MADPIE in Linux kernel
+  Successfully completed the implementation of PIESQUARE in Linux kernel
 
 ## List of files modified:
 + net/sched/sch_pie.c
