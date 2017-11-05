@@ -37,5 +37,5 @@
   Successfully completed the implementation of PISQUARE in Linux kernel
 
 ## List of files modified:
-+ net/sched/sch_pie.c
++ net/sched/sch_pie2.c
 
