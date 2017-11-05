@@ -1,14 +1,14 @@
 
 # This is a wiki for assignment #FP5 in CS822
 
-## Week 1 (September 10 - 16 2017)
+## Week 1 (September 10 - 16, 2017)
 
 + Installed Git in ubuntu.
 + Created a clone of the latest stable Linux Kernel 4.13.1 from https://www.kernel.org/.
 + Did an initial commit of the cloned repository and pushed the changes to Git Hub.
 
 
-## Week 2 (September 24 - 30 2017)
+## Week 2 (September 24 - 30, 2017)
 + Configured git hub and added Collaborators.
 + Reading Paper.
 
