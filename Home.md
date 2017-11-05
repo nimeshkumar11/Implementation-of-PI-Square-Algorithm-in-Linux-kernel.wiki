@@ -24,17 +24,17 @@
 + Removed Scaling of alpha beta from sch_pie2 code.
 
 ## Week 6 (October 22 - 28, 2017)
-+ Added PiSquare logic in src file.
++ Added PISQUARE logic in src file.
 
 ## Week 7 (October 29 - November 4, 2017)
-+ Successfully completed testing of PIESQUARE AQM using Flent.
-+ Sent the generated PIESQUARE Test results to the instructor for review.
++ Successfully completed testing of PISQUARE AQM using Flent.
++ Sent the generated PISQUARE Test results to the instructor for review.
 + Improved the indentation of the code as suggested by the instructor.
-+ Generated the patch for PIESQUARE AQM in Linux kernel.
++ Generated the patch for PISQUARE AQM in Linux kernel.
 
 ## Summary
 
-  Successfully completed the implementation of PIESQUARE in Linux kernel
+  Successfully completed the implementation of PISQUARE in Linux kernel
 
 ## List of files modified:
 + net/sched/sch_pie.c
